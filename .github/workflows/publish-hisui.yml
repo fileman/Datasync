@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main
+      - publish-hisui-packages
     paths:
       - 'src/CommunityToolkit.Datasync.Client/**'
       - 'src/CommunityToolkit.Datasync.Client.EncryptedSqlite/**'
